@@ -4,6 +4,7 @@
   "description": "Reorder items in the VSCode/Cursor status bar using CSS order rules.",
   "version": "0.1.0",
   "publisher": "robertlong",
+  "repository": "https://github.com/robertlong/status-bar-reorder",
   "license": "Unlicense",
   "engines": {
     "vscode": "^1.93.0"

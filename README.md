@@ -10,6 +10,23 @@ This whole thing was vibecoded in ~15 minutes with Claude Opus 4.6, including th
 
 The extension patches the editor's workbench HTML file to inject CSS `order` rules and a small script for status bar items. CSS `order` handles reordering within each side. The script uses a `MutationObserver` to move items between the left and right containers when an item is configured on the opposite side from where it naturally appears.
 
+## Installation
+
+```bash
+git clone https://github.com/robertlong/status-bar-reorder.git
+cd status-bar-reorder
+npm install
+npm run package
+```
+
+This produces a `status-bar-reorder-0.1.0.vsix` file in the project root. To install it:
+
+1. Open VSCode or Cursor
+2. Go to **Extensions** (sidebar)
+3. Click the **...** (three-dot menu) at the top of the Extensions panel
+4. Select **Install from VSIX...**
+5. Choose the generated `.vsix` file
+
 ## Usage
 
 ### 1. Configure your desired order
