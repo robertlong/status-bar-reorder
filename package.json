@@ -1,0 +1,68 @@
+{
+  "name": "status-bar-reorder",
+  "displayName": "Status Bar Reorder",
+  "description": "Reorder items in the VSCode/Cursor status bar using CSS order rules.",
+  "version": "0.1.0",
+  "publisher": "robertlong",
+  "license": "Unlicense",
+  "engines": {
+    "vscode": "^1.93.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "extensionKind": [
+    "ui"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "statusBarReorder.enable",
+        "title": "Status Bar Reorder: Enable"
+      },
+      {
+        "command": "statusBarReorder.disable",
+        "title": "Status Bar Reorder: Disable"
+      },
+      {
+        "command": "statusBarReorder.reload",
+        "title": "Status Bar Reorder: Reload"
+      }
+    ],
+    "configuration": {
+      "title": "Status Bar Reorder",
+      "properties": {
+        "statusBarReorder.leftItems": {
+          "type": "object",
+          "default": {},
+          "description": "Order offsets for left status bar items. Keys are item IDs (e.g. \"status.host\"), values are numeric order values."
+        },
+        "statusBarReorder.rightItems": {
+          "type": "object",
+          "default": {},
+          "description": "Order offsets for right status bar items. Keys are item IDs (e.g. \"status.editor.indentation\"), values are numeric order values."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "package": "vsce package",
+    "vscode:prepublish": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^10.0.0",
+    "@types/vscode": "^1.93.0",
+    "@vscode/vsce": "^3.7.1",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "uuid": "^9.0.0"
+  }
+}
